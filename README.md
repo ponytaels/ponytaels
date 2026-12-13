@@ -11,7 +11,7 @@
 
 
 
-  <small>[ata  ! ](https://kitties.atabook.org/)
+  <small>[ata](https://pinkamena.atabook.org/)
 
 <p align="center">  <img src="https://i.postimg.cc/XJZVDp4Z/1d0aa68c1efc3c6aac1e731689110b2f.gif"width="100"> 
 

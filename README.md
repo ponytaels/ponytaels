@@ -1,6 +1,6 @@
 <small><div align="center">.ㅤㅤ.ㅤㅤ.ㅤㅤ♡ㅤㅤ.ㅤㅤ.ㅤㅤ.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Vollkorn&duration=4200&pause=480&color=940002&center=true&vCenter=true&width=435&lines=Bitches+get+stitches+!;stitches%2C+stitches%2C+stitches+!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Emilys+Candy&duration=6000&pause=1000&color=FFB9EC&width=420&lines=my++princess%2C++my++rainbow++mother++earth++;will++you++ever++let++me++back++under++your++royal++summery++wing%3F)](https://git.io/typing-svg)
 <p align="center">  <img src="https://i.postimg.cc/MT0FRKQc/Untitled292-20260908231832.png"width="900"> 
 </p>
 

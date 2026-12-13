@@ -13,6 +13,6 @@
 
   <small>[ata  ! ](https://kitties.atabook.org/)
 
-<p align="center">  <img src="https://i.postimg.cc/sxQRK8Yb/Untitled308-20261213154359.png"width="60"> 
+<p align="center">  <img src="https://i.postimg.cc/XJZVDp4Z/1d0aa68c1efc3c6aac1e731689110b2f.gif"width="100"> 
 
   <small><div align="center">.ㅤㅤ.ㅤㅤ.ㅤㅤ♡ㅤㅤ.ㅤㅤ.ㅤㅤ.
